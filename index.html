@@ -168,6 +168,8 @@
       <section id="news">
         <h2>News</h2>
         <ul class="news">
+          <li><time datetime="2026-12">Dec 2026</time><span><a href="#pub-doubtprobe">DoubtProbe</a> was accepted to the AAAI 2027 main technical track.</span></li>
+          <li><time datetime="2026-11">Nov 2026</time><span>Two new theory preprints on <a href="#pub-abstain">confidence-threshold abstention</a> (<a href="https://arxiv.org/abs/2611.40653">arXiv</a>) and <a href="#pub-selfplay">memory in self-play theorem proving</a> (<a href="https://arxiv.org/abs/2611.40652">arXiv</a>) are now on arXiv.</span></li>
           <li><time datetime="2026-10">Oct 2026</time><span>Our new work <a href="#pub-hachimi2">HACHIMI-II</a>, which models learner behavior for faithful student simulation, is available on <a href="https://arxiv.org/abs/2610.19654">arXiv</a>.</span></li>
           <li><time datetime="2026-10">Oct 2026</time><span>Our new work on <a href="#pub-agent-replies">unusable replies of LLM agents</a> is available on <a href="https://arxiv.org/abs/2610.19659">arXiv</a>.</span></li>
           <li><time datetime="2026-09">Sep 2026</time><span>Started my MPhil in Artificial Intelligence at HKUST(GZ) and joined the Di² Lab.</span></li>
@@ -210,8 +212,10 @@
           <article class="theme theme-minor">
             <h3>Other Interests</h3>
             <p>
-              LLM agents, recommender systems, and recursive self-improvement (RSI). On agents, our recent work
-              measures and reduces <a href="#pub-agent-replies">unusable agent replies</a>.
+              LLM agents, recommender systems, learning theory, and recursive self-improvement (RSI). Recent work covers
+              <a href="#pub-agent-replies">unusable agent replies</a>,
+              <a href="#pub-abstain">confidence-threshold abstention</a>, and
+              <a href="#pub-selfplay">error tolerance in self-play theorem proving</a>.
             </p>
           </article>
         </div>
@@ -223,6 +227,24 @@
 
         <h3 class="group">Conference Papers</h3>
         <ol class="pubs">
+          <li class="pub" id="pub-doubtprobe">
+            <div class="pub-venue">
+              <span class="venue-logo"><img class="logo-light" src="assets/img/venues/aaai27-lockup.png" alt="AAAI-27 logo" width="592" height="165"><img class="logo-dark" src="assets/img/venues/aaai27-lockup-dark.png" alt="" width="592" height="165"></span>
+              <span class="venue">AAAI 2027</span>
+              <span class="tag tag-main">Main</span>
+              <span class="tag ccf ccf-a">CCF A</span>
+            </div>
+            <div class="pub-body">
+              <h4 class="pub-title">DoubtProbe: Black-Box Jailbreak Defense via Structural Verification and Semantic Auditing</h4>
+              <p class="pub-authors">Xuanyu Yin<sup>*</sup>, <strong class="me">Yilin Jiang</strong><sup>*</sup>, Jun Zhou, Kai Chen, Zhenfu Cao, Xiaolei Dong</p>
+              <p class="pub-where">Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027</p>
+              <p class="pub-tldr">A black-box jailbreak defense based on structural verification and semantic auditing. On Qwen2.5-72B it cuts the JBB attack success rate from 0.293 to 0.100.</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2606.16527">arXiv</a>
+              </p>
+            </div>
+          </li>
+
           <li class="pub" id="pub-eduguardbench">
             <div class="pub-venue">
               <span class="venue-logo"><img class="logo-light" src="assets/img/venues/aaai26-lockup.png" alt="AAAI-26 logo" width="742" height="165"><img class="logo-dark" src="assets/img/venues/aaai26-lockup-dark.png" alt="" width="742" height="165"></span>
@@ -328,6 +350,38 @@
 
         <h3 class="group">Preprints</h3>
         <ol class="pubs">
+          <li class="pub" id="pub-abstain">
+            <div class="pub-venue">
+              <span class="venue-logo"><img class="logo-light" src="assets/img/venues/arxiv.svg" alt="arXiv logo" width="247" height="111"><img class="logo-dark" src="assets/img/venues/arxiv-dark.svg" alt="" width="247" height="111"></span>
+              <span class="venue venue-plain">arXiv 2026</span>
+            </div>
+            <div class="pub-body">
+              <h4 class="pub-title">Answer or Abstain: The Sample Cost of a Confidence Threshold</h4>
+              <p class="pub-authors"><strong class="me">Yilin Jiang</strong></p>
+              <p class="pub-where">arXiv:2611.40653</p>
+              <p class="pub-tldr">Characterizes the minimax risk of binary learning with confidence-threshold abstention via shattered panel systems, proves no single sample-size-independent dimension determines the rate uniformly, and separates natural classes into three regimes of abstention gain.</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2611.40653">arXiv</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="pub" id="pub-selfplay">
+            <div class="pub-venue">
+              <span class="venue-logo"><img class="logo-light" src="assets/img/venues/arxiv.svg" alt="arXiv logo" width="247" height="111"><img class="logo-dark" src="assets/img/venues/arxiv-dark.svg" alt="" width="247" height="111"></span>
+              <span class="venue venue-plain">arXiv 2026</span>
+            </div>
+            <div class="pub-body">
+              <h4 class="pub-title">Can Self-Play Keep Improving Itself? One Step of Memory Raises Its Error Tolerance</h4>
+              <p class="pub-authors"><strong class="me">Yilin Jiang</strong></p>
+              <p class="pub-where">arXiv:2611.40652</p>
+              <p class="pub-tldr">Proves that every memoryless, anonymous local self-play curriculum on subdivided trees stalls at training error O(k<sup>5</sup>/L<sup>2</sup>) against a forgetting prover, whereas storing one parent per sample raises the exact forgetting tolerance by a factor of order L to 1 − 2<sup>−1/L</sup>.</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2611.40652">arXiv</a>
+              </p>
+            </div>
+          </li>
+
           <li class="pub" id="pub-hachimi2">
             <div class="pub-venue">
               <span class="venue-logo"><img class="logo-light" src="assets/img/venues/arxiv.svg" alt="arXiv logo" width="247" height="111"><img class="logo-dark" src="assets/img/venues/arxiv-dark.svg" alt="" width="247" height="111"></span>
@@ -375,22 +429,6 @@
                 <a href="https://arxiv.org/abs/2608.09548">arXiv</a>
                 <a href="https://github.com/ZeroLoss-Lab/ELBench">Code</a>
                 <a href="https://huggingface.co/datasets/ZeroLoss-Lab/ELBench">Dataset</a>
-              </p>
-            </div>
-          </li>
-
-          <li class="pub" id="pub-doubtprobe">
-            <div class="pub-venue">
-              <span class="venue-logo"><img class="logo-light" src="assets/img/venues/arxiv.svg" alt="arXiv logo" width="247" height="111"><img class="logo-dark" src="assets/img/venues/arxiv-dark.svg" alt="" width="247" height="111"></span>
-              <span class="venue venue-plain">arXiv 2026</span>
-            </div>
-            <div class="pub-body">
-              <h4 class="pub-title">DoubtProbe: Black-Box Jailbreak Defense via Structural Verification and Semantic Auditing</h4>
-              <p class="pub-authors">Xuanyu Yin<sup>*</sup>, <strong class="me">Yilin Jiang</strong><sup>*</sup>, Jun Zhou, Kai Chen, Zhenfu Cao, Xiaolei Dong</p>
-              <p class="pub-where">arXiv:2606.16527</p>
-              <p class="pub-tldr">A black-box jailbreak defense based on structural verification and semantic auditing. On Qwen2.5-72B it cuts the JBB attack success rate from 0.293 to 0.100.</p>
-              <p class="pub-links">
-                <a href="https://arxiv.org/abs/2606.16527">arXiv</a>
               </p>
             </div>
           </li>
@@ -478,7 +516,7 @@
       </section>
 
       <footer class="footer">
-        <p>© 2026 Lien Yilin Jiang · Last updated November 2026</p>
+        <p>© 2026 Lien Yilin Jiang · Last updated December 2026</p>
       </footer>
     </main>
   </div>
